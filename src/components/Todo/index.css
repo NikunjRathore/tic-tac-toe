@@ -1,0 +1,10 @@
+ol{
+    border: dashed red 2px;
+    width: 200px;
+    padding: 2%;
+}
+h6{
+    background-color: rgb(55, 145, 197);
+    border-radius: 20%;
+
+}
