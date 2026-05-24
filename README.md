@@ -1,46 +1,152 @@
-# Getting Started with Create React App
+# Tic-Tac-Toe Game
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple Tic-Tac-Toe game built using React and TypeScript.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Interactive Tic-Tac-Toe board
+- Turn-based gameplay
+- Responsive UI
+- Component-based React structure
+- Built with TypeScript
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## Tech Stack
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+- React
+- TypeScript
+- CSS
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Project Setup
 
-### `npm run build`
+Clone the repository:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+git clone https://github.com/yourusername/tic-tac-toe.git
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Go into the project folder:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+cd tic-tac-toe
+```
 
-### `npm run eject`
+Install dependencies:
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+```bash
+npm install
+```
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Run the development server:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+```bash
+npm start
+```
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+---
 
-## Learn More
+## Current Improvements Planned
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 1. Add Refresh / Restart Button
+- Add a button to restart the game instantly.
+- Reset board state and winner status.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 2. Fix Diagonal Winner Detection
+Currently diagonal wins are not detected properly.
+
+Planned fixes:
+- Left diagonal check
+- Right diagonal check
+
+Example:
+```txt
+X | O | X
+O | X | O
+X | O | X
+```
+
+The game should correctly identify diagonal winners.
+
+---
+
+### 3. Add Player Names
+Allow users to:
+- Enter User 1 name
+- Enter User 2 name
+
+Example:
+```txt
+Player 1: Nikunj
+Player 2: Rahul
+```
+
+Display:
+```txt
+Nikunj's Turn
+```
+
+and
+
+```txt
+Rahul Wins!
+```
+
+---
+
+### 4. Improve UI
+Planned UI improvements:
+- Better board styling
+- Hover effects
+- Winning animation
+- Mobile responsiveness
+- Dark mode support
+
+---
+
+### 5. Online Multiplayer Support
+Future goal:
+- Publish game online
+- Allow two random users to play together
+
+Possible technologies:
+- Socket.IO
+- Node.js
+- Express
+
+Future features:
+- Create room
+- Join room
+- Real-time multiplayer
+- Online matchmaking
+
+---
+
+## Future Ideas
+
+- Score tracking
+- AI opponent
+- Sound effects
+- Game history
+- Undo move feature
+
+---
+
+## Learning Goals From This Project
+
+- React component structure
+- State management
+- TypeScript basics
+- Event handling
+- Conditional rendering
+- Game logic implementation
+
+---
+
+## Author
+
+Built by Nikunj 🚀
+
+
